@@ -15,8 +15,9 @@
         flex: 0 0 330px;
     }
 
+    // around the page (the page itself stays white: it is the paper)
     .o_ncd_canvas {
-        background-color: #e9ecef;
+        background-color: $o-gray-200;
     }
 
     .o_ncd_page {
@@ -107,7 +108,9 @@
         padding: 8px 6px;
         text-align: center;
         font-size: 0.85em;
-        background: #fff;
+        // theme colors, so the tiles stay readable in dark mode
+        background-color: $o-view-background-color;
+        color: $body-color;
         display: flex;
         flex-direction: column;
         align-items: center;
